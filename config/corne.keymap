@@ -9,6 +9,17 @@
 #include <dt-bindings/zmk/bt.h>
 
 / {
+        combos {
+                compatible = "zmk,combos";
+
+                combo_studio_unlock {
+                        timeout-ms = <50>;
+                        // Press the two innermost bottom-row keys (B + N) to unlock Studio
+                        key-positions = <5 6>;
+                        bindings = <&studio_unlock>;
+                };
+        };
+
         keymap {
                 compatible = "zmk,keymap";
 
